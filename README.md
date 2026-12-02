@@ -41,6 +41,7 @@
 | [0074-search-a-2d-matrix](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0074-search-a-2d-matrix) |
 | [0222-count-complete-tree-nodes](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0222-count-complete-tree-nodes) |
 | [0278-first-bad-version](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0278-first-bad-version) |
+| [0367-valid-perfect-square](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0374-guess-number-higher-or-lower) |
 ## Interactive
 |  |
@@ -125,6 +126,7 @@
 ## Math
 |  |
 | ------- |
+| [0367-valid-perfect-square](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0367-valid-perfect-square) |
 | [1925-count-square-sum-triples](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1925-count-square-sum-triples) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
