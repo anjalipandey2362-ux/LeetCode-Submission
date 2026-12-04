@@ -31,6 +31,7 @@
 | [0607-sales-person](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0607-sales-person) |
 | [0620-not-boring-movies](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0620-not-boring-movies) |
 | [1148-article-views-i](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1148-article-views-i) |
+| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1407-top-travellers](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1407-top-travellers) |
 | [1661-average-time-of-process-per-machine](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1661-average-time-of-process-per-machine) |
 | [1683-invalid-tweets](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1683-invalid-tweets) |
