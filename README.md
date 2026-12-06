@@ -87,6 +87,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0015-3sum) |
+| [0061-rotate-list](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0061-rotate-list) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -190,4 +191,8 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0292-nim-game) |
+## Linked List
+|  |
+| ------- |
+| [0061-rotate-list](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0061-rotate-list) |
 <!---LeetCode Topics End-->
