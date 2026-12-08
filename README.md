@@ -61,6 +61,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1207-unique-number-of-occurrences) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [2256-minimum-average-difference](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2256-minimum-average-difference) |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [3364-minimum-positive-sum-subarray](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -73,6 +74,7 @@
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0560-subarray-sum-equals-k) |
+| [2256-minimum-average-difference](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3364-minimum-positive-sum-subarray) |
 ## Sorting
 |  |
