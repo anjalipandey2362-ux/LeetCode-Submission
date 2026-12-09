@@ -172,6 +172,7 @@
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0144-binary-tree-preorder-traversal) |
+| [0225-implement-stack-using-queues](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0225-implement-stack-using-queues) |
 ## Union-Find
 |  |
 | ------- |
@@ -200,4 +201,12 @@
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0061-rotate-list) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0225-implement-stack-using-queues) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
