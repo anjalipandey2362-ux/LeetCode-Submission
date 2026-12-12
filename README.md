@@ -134,12 +134,14 @@
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2295-replace-elements-in-an-array) |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3222-find-the-winning-player-in-coin-game) |
 ## Math
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0367-valid-perfect-square) |
 | [1925-count-square-sum-triples](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1925-count-square-sum-triples) |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -194,6 +196,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0292-nim-game) |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3222-find-the-winning-player-in-coin-game) |
 ## Nim Game
 |  |
 | ------- |
