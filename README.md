@@ -175,6 +175,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0190-reverse-bits](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0190-reverse-bits) |
 | [0222-count-complete-tree-nodes](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0222-count-complete-tree-nodes) |
 ## Stack
 |  |
@@ -218,4 +219,8 @@
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0225-implement-stack-using-queues) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0190-reverse-bits](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0190-reverse-bits) |
 <!---LeetCode Topics End-->
