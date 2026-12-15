@@ -99,6 +99,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0509-fibonacci-number](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0509-fibonacci-number) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Tree
@@ -141,6 +142,7 @@
 | ------- |
 | [0292-nim-game](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0367-valid-perfect-square) |
+| [0509-fibonacci-number](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0509-fibonacci-number) |
 | [1925-count-square-sum-triples](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1925-count-square-sum-triples) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -223,4 +225,12 @@
 |  |
 | ------- |
 | [0190-reverse-bits](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0190-reverse-bits) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
