@@ -108,6 +108,7 @@
 | ------- |
 | [0111-minimum-depth-of-binary-tree](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0145-binary-tree-postorder-traversal) |
 | [0222-count-complete-tree-nodes](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0222-count-complete-tree-nodes) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 ## Depth-First Search
@@ -115,6 +116,7 @@
 | ------- |
 | [0111-minimum-depth-of-binary-tree](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0145-binary-tree-postorder-traversal) |
 | [0547-number-of-provinces](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0547-number-of-provinces) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 ## Binary Tree
@@ -122,6 +124,7 @@
 | ------- |
 | [0111-minimum-depth-of-binary-tree](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0145-binary-tree-postorder-traversal) |
 | [0222-count-complete-tree-nodes](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0222-count-complete-tree-nodes) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 ## DP on Trees
@@ -185,6 +188,7 @@
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0145-binary-tree-postorder-traversal) |
 | [0225-implement-stack-using-queues](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0225-implement-stack-using-queues) |
 ## Union-Find
 |  |
