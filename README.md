@@ -17,6 +17,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0171-excel-sheet-column-number](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0171-excel-sheet-column-number) |
 | [1844-replace-all-digits-with-characters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -64,6 +65,7 @@
 | [0997-find-the-town-judge](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0997-find-the-town-judge) |
 | [1207-unique-number-of-occurrences](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1207-unique-number-of-occurrences) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2256-minimum-average-difference](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2295-replace-elements-in-an-array) |
@@ -96,6 +98,7 @@
 | ------- |
 | [0015-3sum](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0015-3sum) |
 | [0061-rotate-list](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0061-rotate-list) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
