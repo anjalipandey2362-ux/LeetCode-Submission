@@ -66,6 +66,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1207-unique-number-of-occurrences) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2256-minimum-average-difference](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2295-replace-elements-in-an-array) |
@@ -193,6 +194,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0145-binary-tree-postorder-traversal) |
 | [0225-implement-stack-using-queues](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0225-implement-stack-using-queues) |
+| [2104-sum-of-subarray-ranges](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
 ## Union-Find
 |  |
 | ------- |
@@ -242,4 +244,8 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0509-fibonacci-number) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
