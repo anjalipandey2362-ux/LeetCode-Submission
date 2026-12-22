@@ -11,6 +11,7 @@
 | [2225-find-players-with-zero-or-one-losses](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2295-replace-elements-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2295-replace-elements-in-an-array) |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -21,6 +22,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
@@ -90,10 +92,12 @@
 | [0015-3sum](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0015-3sum) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
 | ------- |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -172,6 +176,7 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Graph Theory
 |  |
