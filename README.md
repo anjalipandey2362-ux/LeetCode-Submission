@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0202-happy-number](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0202-happy-number) |
 | [0409-longest-palindrome](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0409-longest-palindrome) |
 | [0560-subarray-sum-equals-k](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0560-subarray-sum-equals-k) |
 | [0997-find-the-town-judge](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0997-find-the-town-judge) |
@@ -107,6 +108,7 @@
 | ------- |
 | [0015-3sum](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0015-3sum) |
 | [0061-rotate-list](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0061-rotate-list) |
+| [0202-happy-number](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0202-happy-number) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
@@ -157,6 +159,7 @@
 |  |
 | ------- |
 | [0171-excel-sheet-column-number](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0171-excel-sheet-column-number) |
+| [0202-happy-number](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0202-happy-number) |
 | [0292-nim-game](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0509-fibonacci-number) |
@@ -260,4 +263,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
