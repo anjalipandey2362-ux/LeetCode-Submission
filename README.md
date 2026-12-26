@@ -158,6 +158,7 @@
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0050-powx-n) |
 | [0171-excel-sheet-column-number](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0202-happy-number) |
 | [0292-nim-game](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0292-nim-game) |
@@ -254,6 +255,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0050-powx-n) |
 | [0509-fibonacci-number](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
