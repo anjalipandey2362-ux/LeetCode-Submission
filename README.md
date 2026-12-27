@@ -26,6 +26,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
@@ -155,6 +156,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2295-replace-elements-in-an-array) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3222-find-the-winning-player-in-coin-game) |
+| [3894-traffic-signal-color](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -169,6 +171,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3894-traffic-signal-color) |
 ## Breadth-First Search
 |  |
 | ------- |
