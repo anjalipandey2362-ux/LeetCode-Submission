@@ -82,6 +82,7 @@
 | [3364-minimum-positive-sum-subarray](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Matrix
 |  |
 | ------- |
@@ -92,6 +93,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0560-subarray-sum-equals-k) |
 | [2256-minimum-average-difference](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sorting
 |  |
 | ------- |
