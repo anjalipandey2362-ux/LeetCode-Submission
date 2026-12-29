@@ -74,6 +74,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1207-unique-number-of-occurrences) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2104-sum-of-subarray-ranges](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2256-minimum-average-difference](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2256-minimum-average-difference) |
@@ -87,6 +88,7 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0074-search-a-2d-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1992-find-all-groups-of-farmland) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -136,6 +138,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0145-binary-tree-postorder-traversal) |
 | [0547-number-of-provinces](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0547-number-of-provinces) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -179,6 +182,7 @@
 | ------- |
 | [0111-minimum-depth-of-binary-tree](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0547-number-of-provinces) |
+| [1992-find-all-groups-of-farmland](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1992-find-all-groups-of-farmland) |
 ## Enumeration
 |  |
 | ------- |
