@@ -10,6 +10,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0560-subarray-sum-equals-k) |
 | [0997-find-the-town-judge](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0997-find-the-town-judge) |
 | [1207-unique-number-of-occurrences](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1207-unique-number-of-occurrences) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2295-replace-elements-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2295-replace-elements-in-an-array) |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
@@ -22,6 +23,7 @@
 | [0409-longest-palindrome](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0409-longest-palindrome) |
 | [1844-replace-all-digits-with-characters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -75,6 +77,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2256-minimum-average-difference](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2256-minimum-average-difference) |
@@ -106,6 +109,7 @@
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
