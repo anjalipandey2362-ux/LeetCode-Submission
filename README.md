@@ -15,6 +15,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2295-replace-elements-in-an-array) |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -86,6 +87,7 @@
 | [3364-minimum-positive-sum-subarray](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Matrix
 |  |
@@ -106,6 +108,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -165,6 +168,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2295-replace-elements-in-an-array) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3222-find-the-winning-player-in-coin-game) |
+| [3842-toggle-light-bulbs](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
