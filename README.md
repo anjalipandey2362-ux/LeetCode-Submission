@@ -10,6 +10,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0560-subarray-sum-equals-k) |
 | [0997-find-the-town-judge](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0997-find-the-town-judge) |
 | [1207-unique-number-of-occurrences](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1207-unique-number-of-occurrences) |
+| [1796-second-largest-digit-in-a-string](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2295-replace-elements-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2295-replace-elements-in-an-array) |
@@ -23,6 +24,7 @@
 | [0171-excel-sheet-column-number](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0171-excel-sheet-column-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0345-reverse-vowels-of-a-string) |
 | [0409-longest-palindrome](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/0409-longest-palindrome) |
+| [1796-second-largest-digit-in-a-string](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/anjalipandey2362-ux/LeetCode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
